@@ -1,26 +1,26 @@
-\# Student Task Manager
+## Student Task Manager
 
 
 
-A web-based task management system built using \*\*Flask (Python)\*\* and \*\*MySQL\*\* to help students organize and track tasks effectively.
+A web-based task management system built using Flask (Python) and MySQL to help students organize and track tasks effectively.
 
 
 
-\## 🔧 Features
+## 🔧 Features
 
-\- Add, view, update, and delete tasks
+- Add, view, update, and delete tasks
 
-\- Responsive interface using Bootstrap
+- Responsive interface using Bootstrap
 
-\- Dynamic task rendering with Flask templates
+- Dynamic task rendering with Flask templates
 
-\- MySQL database for persistent storage
+- MySQL database for persistent storage
 
 
 
-\## 🚀 How to Run
+## 🚀 How to Run
 
-1\. Install dependencies:
+1. Install dependencies:
 
    in command prompt:
 
@@ -30,11 +30,11 @@ A web-based task management system built using \*\*Flask (Python)\*\* and \*\*My
 
    python main.py
 
-3\. Open http://127.0.0.1:5000 ( or the link to the application obtained in the terminal) in your browser.
+3. Open http://127.0.0.1:5000 ( or the link to the application obtained in the terminal) in your browser.
 
 GITHUB PAGE: https://binduhasini11.github.io/Student-Task-Manager/
 
-\## Documentation
+## Documentation
 
 📄 Full project report: (pyproject_StudentTaskManager.pdf)
 
