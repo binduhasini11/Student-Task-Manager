@@ -15,7 +15,7 @@ cursor = db.cursor(dictionary=True)
 
 @app.route('/')
 def index():
-    cursor.execute("SELECT * FROM tasks ORDER BY deadline")
+    cursor.execute("SELECT * FROM tasks ORDER BY FIELD(priority, 'High', 'Medium', 'Low'), deadline")
     tasks = cursor.fetchall()
     today = date.today()
     for t in tasks:
@@ -35,9 +35,12 @@ def add_task():
     title = request.form['title']
     desc = request.form['description']
     deadline = request.form['deadline']
-    priority = request.form['priority']
-    cursor.execute("INSERT INTO tasks (title, description, deadline, priority, status) VALUES (%s,%s,%s,%s,%s)",
-                   (title, desc, deadline, priority, 'Pending'))
+    priority = request.form['priority']  # Captured from feature-code-priority branch
+    
+    cursor.execute(
+        "INSERT INTO tasks (title, description, deadline, priority, status) VALUES (%s, %s, %s, %s, %s)",
+        (title, desc, deadline, priority, 'Pending')
+    )
     db.commit()
     return redirect('/')
 
